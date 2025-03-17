@@ -2,6 +2,12 @@
 import { shopItemsData } from "./samp.js";
 
     console.log(shopItemsData);
+
+
+
+
+
+    
             
 
 
